@@ -3,7 +3,10 @@
 **Hold a key. Speak. Let go.** Clean text lands wherever your cursor is.
 Use it for essays, code, and talking to your AI. You speak about 3x faster than you type.
 
-## [⬇ Download for Windows](../../releases/latest)
+> **Linux port in progress.** This fork is moving Voxa from Windows to Linux, starting with GNOME and KDE on Wayland.
+> There is no Linux build yet, and the code here is still the Windows version. See [Linux port](#linux-port) for status.
+
+## [⬇ Download for Windows](https://github.com/bennettc1213/voxa/releases/latest)
 
 Click the link, then download **Voxa-Windows.zip** under *Assets*.
 
@@ -20,6 +23,20 @@ Hold to talk · Hands-free (double-tap to lock) · Auto clean-up · Backtrack ("
 4. **Hold the key, speak, release.** Your text pastes at the blinking cursor in any app.
 
 Closing the window keeps Voxa running in the system tray. Right-click the tray icon to quit.
+
+## Linux port
+
+Target: a `.deb` for Ubuntu, with the same hold-to-talk and double-tap controls as Windows.
+
+| Piece | Linux approach | Status |
+|---|---|---|
+| Talk key | GlobalShortcuts desktop portal | Prototype works on GNOME 50, including the Copilot key |
+| Recording pill | Electron window through XWayland | Prototype shows without taking focus |
+| Clipboard | Electron clipboard | Prototype works from the background |
+| Paste | Virtual keyboard through `/dev/uinput` | Not tested yet |
+| Recording, Groq calls, packaging | See the plan | Not started |
+
+Prototypes are not in this repo yet. The full plan and test results are in [LINUX_PORT.md](LINUX_PORT.md).
 
 ## Privacy
 
